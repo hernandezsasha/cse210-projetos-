@@ -2,8 +2,12 @@ using System;
 
 class Program
 {
+    // Criatividade extra: adicionei níveis ao programa.
+    // O nível muda conforme os pontos acumulados pelo usuário.
     static void Main(string[] args)
     {
-        Console.WriteLine("Olá, Mundo! Este é o Projeto MetasEternas.");
+        GerenciadorDeMetas gerenciador = new GerenciadorDeMetas();
+
+        gerenciador.Iniciar();
     }
 }
